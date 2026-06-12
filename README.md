@@ -97,9 +97,3 @@ A remoção do contêiner não remove automaticamente a imagem utilizada.
 
 
 
-![Uploading Captura de tela 2026-06-12 184900.png…]()
-
-
-
-
-
